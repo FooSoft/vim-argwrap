@@ -1,18 +1,15 @@
-# Vim-ArgWrap
+# ArgWrap
 
 *Note: This project is deprecated. If you are a Neovim user, please upgrade to
-[argonaut.nvim](https://foosoft.net/projects/argonaut.nvim), the successor to Vim-ArgWrap.*
+[Argonaut](/alex/argonaut.nvim), the successor to Vim-ArgWrap.*
 
-Vim-ArgWrap is an industrial strength argument wrapping and unwrapping extension for the Vim text editor. It can be used
-for collapsing and expanding everything from function calls to array and dictionary definitions.  All operations are
-easily reversible and correctly preserve the indentation of the surrounding code.
+ArgWrap is an industrial strength argument wrapping and unwrapping extension for the Vim text editor. It can be used for collapsing and expanding everything from function calls to array and dictionary definitions. All operations are easily reversible and correctly preserve the indentation of the surrounding code.
 
 ![](img/demo.gif)
 
 ## Installation and Usage
 
-1.  Clone or otherwise download ArgWrap extension. Users of [pathogen.vim](https://github.com/tpope/vim-pathogen) can
-    clone the repository directly to their bundle directory:
+1.  Clone or otherwise download ArgWrap extension. Users of [pathogen.vim](https://github.com/tpope/vim-pathogen) can clone the repository directly to their bundle directory:
     ```
     git clone https://git.foosoft.net/alex/vim-argwrap.git ~/.vim/bundle/vim-argwrap
     ```
@@ -25,11 +22,7 @@ easily reversible and correctly preserve the indentation of the surrounding code
 
 ## Configuration
 
-You can customize the behavior of this extension by setting values for any of the following optional *buffer* and
-*global* configuration variables in your `.vimrc` file. Buffer variables (prefixed with `b:`) take precedence over
-global variables (prefixed with `g:`), making them ideal for configuring the behavior of this extension on a file by
-file basis using `ftplugin` or `autocmd`. For example, the `argwrap_tail_comma` variable has two variants declared as
-`b:argwrap_tail_comma` and `g:argwrap_tail_comma`, for buffer and global scopes respectively.
+You can customize the behavior of this extension by setting values for any of the following optional *buffer* and *global* configuration variables in your `.vimrc` file. Buffer variables (prefixed with `b:`) take precedence over global variables (prefixed with `g:`), making them ideal for configuring the behavior of this extension on a file by file basis using `ftplugin` or `autocmd`. For example, the `argwrap_tail_comma` variable has two variants declared as `b:argwrap_tail_comma` and `g:argwrap_tail_comma`, for buffer and global scopes respectively.
 
 *   `argwrap_line_prefix`
 
