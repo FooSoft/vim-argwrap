@@ -1,7 +1,7 @@
 # ArgWrap
 
 *Note: This project is deprecated. If you are a Neovim user, please upgrade to
-[Argonaut](/alex/argonaut.nvim), the successor to Vim-ArgWrap.*
+[Argonaut](https://git.foosoft.net/alex/argonaut.nvim), the successor to Vim-ArgWrap.*
 
 ArgWrap is an industrial strength argument wrapping and unwrapping extension for the Vim text editor. It can be used for collapsing and expanding everything from function calls to array and dictionary definitions. All operations are easily reversible and correctly preserve the indentation of the surrounding code.
 
