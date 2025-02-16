@@ -1,7 +1,7 @@
 # ArgWrap
 
 *Note: This project is deprecated. If you are a Neovim user, please upgrade to
-[Argonaut](https://git.foosoft.net/alex/argonaut.nvim), the successor to Vim-ArgWrap.*
+[Argonaut](https://git.sr.ht/~foosoft/argonaut.nvim), the successor to Vim-ArgWrap.*
 
 ArgWrap is an industrial strength argument wrapping and unwrapping extension for the Vim text editor. It can be used for collapsing and expanding everything from function calls to array and dictionary definitions. All operations are easily reversible and correctly preserve the indentation of the surrounding code.
 
@@ -11,7 +11,7 @@ ArgWrap is an industrial strength argument wrapping and unwrapping extension for
 
 1.  Clone or otherwise download ArgWrap extension. Users of [pathogen.vim](https://github.com/tpope/vim-pathogen) can clone the repository directly to their bundle directory:
     ```
-    git clone https://git.foosoft.net/alex/vim-argwrap.git ~/.vim/bundle/vim-argwrap
+    git clone https://git.sr.ht/~foosoft/vim-argwrap ~/.vim/bundle/vim-argwrap
     ```
 2.  Create a keyboard binding for the `ArgWrap` command. For example, to declare a normal mode mapping, add: \
     ```
